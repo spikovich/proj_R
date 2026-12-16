@@ -1,10 +1,10 @@
 ticker: AAPL
-spot_price: 332.6700
-spot_date: 2026-12-14
+spot_price: NA
+spot_date: 2026-12-15
 option_expiry: 2027-02-19
-days_to_expiry: 66
-years_to_expiry: 0.1808
-n_options: 38
+days_to_expiry: 65
+years_to_expiry: 0.1781
+n_options: 85
 market_was_open: FALSE
 price_source: last trade
-fetched_at: 2026-12-15 12:18:18.881349
+fetched_at: 2026-12-16 07:33:59.571193
